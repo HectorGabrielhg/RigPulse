@@ -1,0 +1,48 @@
+RigPulse - Freeware License / Licencia freeware
+Copyright (c) 2026 Héctor Gabriel. All rights reserved. Todos los derechos reservados.
+
+English summary (the Spanish text below is the binding version):
+RigPulse is free to download and use on your own computers. It is closed-source
+freeware, not open-source software. You may share the link to
+https://github.com/HectorGabrielhg/RigPulse, but you may not sell, rent,
+redistribute or re-upload RigPulse or its installer elsewhere without the
+author's permission. It is provided "as is", without warranty of any kind.
+Donations are voluntary and do not change these terms. Third-party open-source
+components keep their own licenses (see THIRD_PARTY_NOTICES.txt).
+
+------------------------------------------------------------------------------
+
+RigPulse — Condiciones de uso
+Versión 2.1 · diciembre de 2026
+
+Al instalar o usar RigPulse aceptas estas condiciones. Si no las aceptas, no lo instales.
+
+1. Licencia
+RigPulse es gratuito. El autor te concede una licencia personal, gratuita, no exclusiva e intransferible para instalar y usar RigPulse en tus propios equipos. RigPulse se licencia, no se vende: el autor conserva todos los derechos sobre su código, su nombre y su logotipo. La descarga oficial está en https://github.com/HectorGabrielhg/RigPulse.
+
+2. Lo que está y no está permitido
+Puedes compartir el enlace a la página oficial con quien quieras. No está permitido vender, alquilar, redistribuir o publicar RigPulse (ni su instalador) en otros sitios sin permiso del autor, ni quitar sus avisos de autoría o de licencias.
+
+3. Donaciones
+Las donaciones son voluntarias. No son un pago por RigPulse, no dan derecho a soporte, funciones extra ni garantías, y no cambian estas condiciones.
+
+4. Componentes de terceros
+RigPulse incluye componentes de código abierto (Qt, PySide6, LibreHardwareMonitor, PresentMon y otros) que siguen bajo sus propias licencias, listadas en THIRD_PARTY_NOTICES.txt. Estas condiciones no limitan los derechos que te dan esas licencias. En particular, puedes modificar y sustituir las bibliotecas de Qt y PySide6, y examinar y depurar RigPulse para usarlo con esas versiones modificadas.
+
+5. Uso bajo tu responsabilidad
+RigPulse borra archivos temporales, cambia ajustes de Windows, crea tareas programadas y, si lo pides, instala el controlador PawnIO (de terceros). Antes de cada acción te muestra qué va a hacer: revísalo y guarda copias de seguridad de tus datos importantes.
+
+6. Sin garantías
+RigPulse se ofrece «tal cual». Las lecturas de temperatura, FPS y salud de los discos son orientativas y pueden ser inexactas. No se garantiza que funcione sin errores ni en todos los equipos.
+
+7. Limitación de responsabilidad
+En la medida en que lo permita la ley, el autor no responde de pérdidas de datos, daños en el equipo, lucro cesante ni otros daños directos o indirectos derivados del uso de RigPulse, que se ofrece gratis.
+
+8. Privacidad
+RigPulse funciona en tu equipo y no envía datos personales ni de uso a ningún servidor. Solo se conecta a internet para comprobar una vez por semana si hay versiones nuevas de los componentes de sensores (nuget.org y winget; se desactiva en Ajustes → Sensores) y cuando tú lo pides. Tu configuración se guarda en %LOCALAPPDATA%\PCOptimizer.
+
+9. Fin de la licencia
+La licencia termina si incumples estas condiciones; en ese caso debes desinstalar RigPulse. Los puntos 4, 6 y 7 siguen vigentes.
+
+10. Tus derechos como consumidor
+Estas condiciones no limitan los derechos que la ley de tu país te reconoce como consumidor y que no pueden excluirse por contrato.

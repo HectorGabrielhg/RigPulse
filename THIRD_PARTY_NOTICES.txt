@@ -1,0 +1,102 @@
+RigPulse — Avisos y licencias de componentes de terceros
+=======================================================
+
+RigPulse incluye los componentes de código abierto de esta lista. Cada uno sigue bajo su propia licencia;
+los textos completos están en esta misma carpeta («licenses», junto a RigPulse.exe). Estas licencias se
+aplican a esos componentes, no a RigPulse en sí.
+
+
+1. Qt 6.12.1 y Qt for Python (PySide6 6.12.1, Shiboken6 6.12.1)
+---------------------------------------------------------------
+Licencia: GNU Lesser General Public License v3 (LGPL-3.0-only).
+Textos: LGPL-3.0.txt y GPL-3.0.txt (la LGPL v3 se apoya en la GPL v3).
+Copyright (C) The Qt Company Ltd. y otros colaboradores.
+Web: https://www.qt.io/ · https://doc.qt.io/qtforpython-6/
+
+RigPulse usa Qt y PySide6 sin modificar, como archivos independientes que se cargan al arrancar. Solo
+incluye los módulos qtbase y qtsvg de Qt.
+
+Cómo usar tu propia versión (derecho que te da la LGPL):
+  * Los archivos están en la carpeta de instalación, en «_internal\PySide6» (Qt6Core.dll, Qt6Gui.dll,
+    Qt6Widgets.dll, Qt6Network.dll, Qt6Svg.dll, Qt6OpenGL.dll, los .pyd y la carpeta «plugins») y en
+    «_internal\shiboken6».
+  * Puedes sustituirlos por una versión modificada o compilada por ti que sea compatible (Qt 6 y PySide6
+    de la misma serie, para Python 3.13 de 64 bits). Nada lo impide, y puedes examinar y depurar RigPulse
+    para comprobar que tus cambios funcionan.
+
+Código fuente de las versiones exactas incluidas:
+  * Qt 6.12.1: https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/
+    (qtbase-everywhere-src-6.12.1 y qtsvg-everywhere-src-6.12.1)
+  * PySide6 y Shiboken6 6.12.1: https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/
+    (pyside-setup-everywhere-src-6.12.1)
+Si esos enlaces dejan de funcionar, pide el código fuente al autor de RigPulse (https://github.com/HectorGabrielhg/RigPulse/issues) y se te
+facilitará una copia sin coste adicional, durante al menos tres años desde la última versión distribuida.
+Qt incluye a su vez código de terceros (FreeType, HarfBuzz, libpng, libjpeg, PCRE2, zlib, entre otros);
+sus licencias se enumeran en https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+
+2. LibreHardwareMonitorLib 0.9.6 y sus dependencias
+---------------------------------------------------
+LibreHardwareMonitorLib 0.9.6 — Mozilla Public License 2.0 (MPL-2.0.txt)
+    © LibreHardwareMonitor. Código fuente: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+BlackSharp.Core 1.0.7 — MPL-2.0 — © Florian K. — https://github.com/Blacktempel/BlackSharp
+DiskInfoToolkit 1.1.2 — MPL-2.0 — © Florian K. — https://github.com/Blacktempel/DiskInfoToolkit
+RAMSPDToolkit-NDD 1.4.2 — MPL-2.0 — © Florian K. — https://github.com/Blacktempel/RAMSPDToolkit
+    Se incluyen sin modificar. El código fuente está en las direcciones anteriores.
+HidSharp 2.6.4 — Apache License 2.0 (HidSharp-LICENSE.txt y Apache-2.0.txt)
+    Copyright 2010-2025 James F. Bellinger — https://software.seekye.com/hidsharp
+System.Buffers, System.Memory, System.Numerics.Vectors, System.Runtime.CompilerServices.Unsafe,
+System.Security.AccessControl, System.Security.Claims, System.Security.Principal.Windows,
+System.Threading.AccessControl — Licencia MIT (ver «Licencia MIT de .NET» al final)
+    © .NET Foundation and Contributors / Microsoft Corporation — https://github.com/dotnet/runtime
+
+
+3. PresentMon 2.6.1 (medición de FPS)
+-------------------------------------
+Licencia MIT (PresentMon-LICENSE.txt). Copyright (C) 2017-2024 Intel Corporation.
+https://github.com/GameTechDev/PresentMon — se incluye el ejecutable oficial firmado por Intel, sin cambios.
+
+
+4. Python y bibliotecas de Python
+---------------------------------
+Python 3.13.14 — Python Software Foundation License (Python-LICENSE.txt, que incluye también las licencias
+    de los componentes que trae Python para Windows: OpenSSL, libffi, zlib, bzip2, SQLite, etc.)
+psutil 7.2.2 — BSD 3-Clause (psutil-LICENSE.txt) — https://github.com/giampaolo/psutil
+pythonnet 3.2.1 — MIT (pythonnet-LICENSE.txt) — https://github.com/pythonnet/pythonnet
+clr_loader 0.3.1 — MIT (clr_loader-LICENSE.txt) — https://github.com/pythonnet/clr-loader
+cffi 2.1.1 — MIT (cffi-LICENSE.txt) — https://github.com/python-cffi/cffi
+pycparser 3.0 — BSD 3-Clause (pycparser-LICENSE.txt) — https://github.com/eliben/pycparser
+Send2Trash 2.2.0 — BSD 3-Clause (Send2Trash-LICENSE.txt) — https://github.com/arsenetar/send2trash
+
+
+5. PyInstaller 6.22.3 (empaquetado)
+-----------------------------------
+El programa de arranque de PyInstaller se distribuye bajo la GPL v2 con la «excepción del bootloader», que
+permite usarlo en programas con cualquier licencia (PyInstaller-COPYING.txt).
+
+
+Licencia MIT de .NET (paquetes System.*)
+----------------------------------------
+The MIT License (MIT)
+
+Copyright (c) .NET Foundation and Contributors
+
+All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
