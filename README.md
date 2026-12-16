@@ -5,7 +5,7 @@
 <h1 align="center">RigPulse</h1>
 
 <p align="center">
-  Temperaturas, salud de discos, limpieza, modo rendimiento y modo gaming para Windows 10/11, en una sola ventana.<br/>
+  Temperaturas, salud de discos, limpieza, antivirus básico, modo rendimiento y modo gaming para Windows 10/11, en una sola ventana.<br/>
   Gratis. Sin anuncios. No envía tus datos a ningún sitio.
 </p>
 
@@ -29,9 +29,10 @@
 | **Modo rendimiento** | Para trabajar con programas pesados: máximo rendimiento de energía, menos efectos visuales y más prioridad para la app que usas. Al desactivarlo todo vuelve a como estaba. |
 | **Modo gaming** | Alto rendimiento y prioridad al juego, manual o automático al abrir un juego. |
 | **Mini panel** | Ventana pequeña siempre encima con temperaturas, uso y FPS mientras juegas. |
+| **Antivirus básico** | Vigila en tiempo real Descargas y Escritorio y analiza cada memoria USB al conectarla, con el motor de Microsoft Defender y reglas propias (doble extensión, accesos directos que lanzan scripts, `autorun.inf`, archivos sin firma…). Te avisa y tú decides: cuarentena o ignorar. Complementa a Defender, no lo sustituye. |
 | **Seguridad** | Análisis con Microsoft Defender y cuarentena de archivos sospechosos. |
 | **Privacidad** | Ajustes de telemetría de Windows, uno por uno y con opción de deshacer. |
-| **Respaldo** | Copias de carpetas o discos a otro disco, incrementales, con vista previa, velocidad y tiempo restante. |
+| **Respaldo** | Copias de carpetas o discos a otro disco, incrementales, con vista previa, velocidad y tiempo restante. Motor de copia propio, más rápido que Robocopy. |
 
 ## Instalación
 
@@ -44,7 +45,7 @@ Hay dos versiones, con las mismas funciones. Descárgalas desde [Releases](https
 | Menú Inicio y escritorio | ✔ | ✘ |
 | Arrancar con Windows y limpieza programada | ✔ | ✘ |
 | Dónde guarda tus ajustes | `%LOCALAPPDATA%\PCOptimizer` | Carpeta `Datos`, junto a `RigPulse.exe` |
-| Cómo se quita | *Configuración → Aplicaciones* | Borrando su carpeta |
+| Cómo se quita | *Ajustes → Desinstalar RigPulse* o *Configuración → Aplicaciones* | *Ajustes → Desinstalar RigPulse* o borrando su carpeta |
 
 Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar Python ni nada más.
 
@@ -55,7 +56,7 @@ Al abrir el instalador, Windows SmartScreen puede mostrar ese aviso. Sale con ca
 Si quieres comprobar que el archivo es el original, compara su huella SHA-256 con la que aparece en la página de cada versión:
 
 ```powershell
-Get-FileHash .\RigPulse-Setup-2.1.0.exe -Algorithm SHA256
+Get-FileHash .\RigPulse-Setup-2.2.0.exe -Algorithm SHA256
 ```
 
 Descárgalo solo desde esta página. Si lo encuentras en otro sitio, no es oficial.
