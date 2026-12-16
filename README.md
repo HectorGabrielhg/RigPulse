@@ -5,7 +5,7 @@
 <h1 align="center">RigPulse</h1>
 
 <p align="center">
-  Temperaturas, salud de discos, limpieza y modo gaming para Windows 10/11, en una sola ventana.<br/>
+  Temperaturas, salud de discos, limpieza, modo rendimiento y modo gaming para Windows 10/11, en una sola ventana.<br/>
   Gratis. Sin anuncios. No envía tus datos a ningún sitio.
 </p>
 
@@ -22,24 +22,31 @@
 | **Panel** | Uso de CPU, RAM, GPU y disco en tiempo real, temperaturas y espacio de cada unidad. |
 | **Recomendaciones** | Revisa temperaturas, RAM, discos, archivos basura y programas de inicio, y te dice qué conviene hacer. Tú eliges qué se aplica. |
 | **Programas de inicio** | Lo que arranca con Windows. Puedes desactivarlo y volver a activarlo (no desinstala nada). |
-| **Salud de discos** | Estado SMART, vida útil restante, horas encendido, datos escritos, temperatura y errores. |
-| **Almacenamiento** | Qué carpetas y archivos ocupan más, y cachés de navegadores y programas. |
+| **Salud de discos** | SMART leído directamente del disco (NVMe y SATA): vida útil restante, horas, datos escritos, temperatura, sectores dañados y errores, con la tabla completa de atributos. **Test de superficie** que mide el tiempo de lectura de cada zona del disco. |
+| **Almacenamiento** | Qué carpetas y archivos ocupan más (con barras de porcentaje), y cachés de navegadores y programas. Analiza un disco varias veces más rápido que la consola. |
 | **Limpieza** | Temporales, cachés, miniaturas, shaders, logs, Windows Update y papelera, con vista previa antes de borrar. |
-| **Memoria RAM** | Procesos que más consumen y liberación de memoria. |
+| **Memoria RAM** | Procesos que más consumen, con su porcentaje de la RAM, y liberación de memoria. |
+| **Modo rendimiento** | Para trabajar con programas pesados: máximo rendimiento de energía, menos efectos visuales y más prioridad para la app que usas. Al desactivarlo todo vuelve a como estaba. |
 | **Modo gaming** | Alto rendimiento y prioridad al juego, manual o automático al abrir un juego. |
 | **Mini panel** | Ventana pequeña siempre encima con temperaturas, uso y FPS mientras juegas. |
 | **Seguridad** | Análisis con Microsoft Defender y cuarentena de archivos sospechosos. |
 | **Privacidad** | Ajustes de telemetría de Windows, uno por uno y con opción de deshacer. |
-| **Respaldo** | Copias de carpetas o discos a otro disco, incrementales y con vista previa. |
+| **Respaldo** | Copias de carpetas o discos a otro disco, incrementales, con vista previa, velocidad y tiempo restante. |
 
 ## Instalación
 
-1. Descarga `RigPulse-Setup-x.y.z.exe` desde [Releases](https://github.com/HectorGabrielhg/RigPulse/releases/latest).
-2. Ábrelo y sigue los pasos. Se instala solo para tu usuario y no pide permisos de administrador para instalarse.
+Hay dos versiones, con las mismas funciones. Descárgalas desde [Releases](https://github.com/HectorGabrielhg/RigPulse/releases/latest):
+
+| | Completa (recomendada) | Portable |
+|---|---|---|
+| Archivo | `RigPulse-Setup-x.y.z.exe` | `RigPulse-Portable-x.y.z.zip` |
+| Cómo se usa | Ábrelo y sigue los pasos. Se instala solo para tu usuario, sin pedir administrador | Descomprime el .zip y abre `RigPulse.exe`. Funciona también desde un USB |
+| Menú Inicio y escritorio | ✔ | ✘ |
+| Arrancar con Windows y limpieza programada | ✔ | ✘ |
+| Dónde guarda tus ajustes | `%LOCALAPPDATA%\PCOptimizer` | Carpeta `Datos`, junto a `RigPulse.exe` |
+| Cómo se quita | *Configuración → Aplicaciones* | Borrando su carpeta |
 
 Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar Python ni nada más.
-
-Se desinstala desde *Configuración → Aplicaciones*, como cualquier otro programa.
 
 ### "Windows protegió su PC"
 
@@ -48,7 +55,7 @@ Al abrir el instalador, Windows SmartScreen puede mostrar ese aviso. Sale con ca
 Si quieres comprobar que el archivo es el original, compara su huella SHA-256 con la que aparece en la página de cada versión:
 
 ```powershell
-Get-FileHash .\RigPulse-Setup-2.0.0.exe -Algorithm SHA256
+Get-FileHash .\RigPulse-Setup-2.1.0.exe -Algorithm SHA256
 ```
 
 Descárgalo solo desde esta página. Si lo encuentras en otro sitio, no es oficial.
@@ -59,7 +66,7 @@ RigPulse funciona sin administrador. Con administrador se desbloquean la tempera
 
 ## Privacidad
 
-RigPulse no envía datos personales ni de uso a ningún servidor. Solo se conecta a internet una vez por semana para ver si hay versiones nuevas de los componentes de sensores (se puede desactivar en Ajustes) y cuando tú lo pides. Tu configuración se guarda en `%LOCALAPPDATA%\PCOptimizer`.
+RigPulse no envía datos personales ni de uso a ningún servidor. Solo se conecta a internet una vez por semana para ver si hay versiones nuevas de los componentes de sensores (se puede desactivar en Ajustes) y cuando tú lo pides. Tu configuración se guarda en `%LOCALAPPDATA%\PCOptimizer` (la versión portable, en su carpeta `Datos`).
 
 ## Errores y sugerencias
 
@@ -67,7 +74,7 @@ Abre un [issue](https://github.com/HectorGabrielhg/RigPulse/issues) contando qu�
 
 ## Licencia
 
-RigPulse es **freeware**: gratis para uso personal, con el código cerrado. Puedes compartir el enlace a esta página, pero no redistribuir el instalador en otros sitios. Las condiciones completas están en [LICENSE](LICENSE).
+RigPulse es **freeware**: gratis para uso personal, con el código cerrado. Puedes compartir el enlace a esta página, pero no redistribuir el instalador ni la versión portable en otros sitios. Las condiciones completas están en [LICENSE](LICENSE).
 
 Incluye componentes de código abierto (Qt y PySide6 bajo LGPL v3, LibreHardwareMonitor, PresentMon, psutil y otros), que mantienen sus propias licencias. La lista completa va con la app, en la carpeta `licenses`, y también en [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
