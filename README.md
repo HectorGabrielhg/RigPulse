@@ -22,17 +22,18 @@
 | **Panel** | Uso de CPU, RAM, GPU y disco en tiempo real, temperaturas y espacio de cada unidad. |
 | **Recomendaciones** | Revisa temperaturas, RAM, discos, archivos basura y programas de inicio, y te dice qué conviene hacer. Tú eliges qué se aplica. |
 | **Programas de inicio** | Lo que arranca con Windows. Puedes desactivarlo y volver a activarlo (no desinstala nada). |
-| **Salud de discos** | SMART leído directamente del disco (NVMe y SATA): vida útil restante, horas, datos escritos, temperatura, sectores dañados y errores, con la tabla completa de atributos. **Test de superficie** que mide el tiempo de lectura de cada zona del disco. |
+| **Salud de discos** | SMART leído directamente del disco (NVMe, SATA y SSD en cajas USB): vida útil restante, horas, datos escritos, temperatura, sectores dañados, registro de errores del propio disco y la tabla completa de atributos. **Autoprueba** interna del disco y **test de superficie** que mide el tiempo de lectura de cada zona y vuelve a probar las zonas lentas. |
 | **Almacenamiento** | Qué carpetas y archivos ocupan más (con barras de porcentaje), y cachés de navegadores y programas. Analiza un disco varias veces más rápido que la consola. |
 | **Limpieza** | Temporales, cachés, miniaturas, shaders, logs, Windows Update y papelera, con vista previa antes de borrar. |
 | **Memoria RAM** | Procesos que más consumen, con su porcentaje de la RAM, y liberación de memoria. |
-| **Modo rendimiento** | Para trabajar con programas pesados: máximo rendimiento de energía, menos efectos visuales y más prioridad para la app que usas. Al desactivarlo todo vuelve a como estaba. |
-| **Modo gaming** | Alto rendimiento y prioridad al juego, manual o automático al abrir un juego. |
+| **Modo rendimiento** | Para trabajar con programas pesados: máximo rendimiento de energía, menos efectos visuales y más prioridad para la app que usas. Se puede activar solo al abrir los programas que elijas. Al desactivarlo todo vuelve a como estaba. |
+| **Modo gaming** | Alto rendimiento y prioridad al juego, manual o automático al abrir un juego; las apps en segundo plano le ceden CPU, memoria y disco. Resumen de cada partida (FPS, 1 % low, temperaturas y qué apps molestaron) y una revisión del PC para juegos. |
 | **Mini panel** | Ventana pequeña siempre encima con temperaturas, uso y FPS mientras juegas. |
 | **Antivirus básico** | Vigila en tiempo real Descargas y Escritorio y analiza cada memoria USB al conectarla, con el motor de Microsoft Defender y reglas propias (doble extensión, accesos directos que lanzan scripts, `autorun.inf`, archivos sin firma…). Te avisa y tú decides: cuarentena o ignorar. Complementa a Defender, no lo sustituye. |
 | **Seguridad** | Análisis con Microsoft Defender y cuarentena de archivos sospechosos. |
 | **Privacidad** | Ajustes de telemetría de Windows, uno por uno y con opción de deshacer. |
-| **Respaldo** | Copias de carpetas o discos a otro disco, incrementales, con vista previa, velocidad y tiempo restante. Motor de copia propio, más rápido que Robocopy. |
+| **Respaldo** | Copias de carpetas o discos a otro disco, incrementales, con vista previa, velocidad y tiempo restante. Motor de copia propio, más rápido que Robocopy. Guarda las **versiones anteriores** de lo que cambia o se quita, **verifica** cada copia, se puede **programar** (cada día, cada semana o al conectar el disco) y **restaurar** archivos por fecha. |
+| **Actualizaciones** | Avisa cuando hay una versión nueva de RigPulse y la instala con un clic, comprobando antes su huella SHA-256. Nunca se instala sola. |
 
 ## Instalación
 
@@ -56,7 +57,7 @@ Al abrir el instalador, Windows SmartScreen puede mostrar ese aviso. Sale con ca
 Si quieres comprobar que el archivo es el original, compara su huella SHA-256 con la que aparece en la página de cada versión:
 
 ```powershell
-Get-FileHash .\RigPulse-Setup-2.2.0.exe -Algorithm SHA256
+Get-FileHash .\RigPulse-Setup-2.2.1.exe -Algorithm SHA256
 ```
 
 Descárgalo solo desde esta página. Si lo encuentras en otro sitio, no es oficial.
@@ -67,7 +68,7 @@ RigPulse funciona sin administrador. Con administrador se desbloquean la tempera
 
 ## Privacidad
 
-RigPulse no envía datos personales ni de uso a ningún servidor. Solo se conecta a internet una vez por semana para ver si hay versiones nuevas de los componentes de sensores (se puede desactivar en Ajustes) y cuando tú lo pides. Tu configuración se guarda en `%LOCALAPPDATA%\PCOptimizer` (la versión portable, en su carpeta `Datos`).
+RigPulse no envía datos personales ni de uso a ningún servidor. Solo se conecta a internet una vez por semana para ver si hay versiones nuevas de RigPulse (en esta página de GitHub) y de los componentes de sensores, sin enviar nada tuyo (las dos comprobaciones se pueden desactivar en Ajustes), y cuando tú lo pides. Tu configuración se guarda en `%LOCALAPPDATA%\PCOptimizer` (la versión portable, en su carpeta `Datos`).
 
 ## Errores y sugerencias
 
