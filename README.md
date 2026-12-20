@@ -22,7 +22,7 @@
 | **Panel** | Uso de CPU, RAM, GPU y disco en tiempo real, temperaturas y espacio de cada unidad. |
 | **Recomendaciones** | Revisa temperaturas, RAM, discos, archivos basura y programas de inicio, y te dice qué conviene hacer. Tú eliges qué se aplica. |
 | **Programas de inicio** | Lo que arranca con Windows. Puedes desactivarlo y volver a activarlo (no desinstala nada). |
-| **Salud de discos** | SMART leído directamente del disco (NVMe, SATA y SSD en cajas USB): vida útil restante, horas, datos escritos, temperatura, sectores dañados, registro de errores del propio disco y la tabla completa de atributos. **Autoprueba** interna del disco y **test de superficie** que mide el tiempo de lectura de cada zona y vuelve a probar las zonas lentas. |
+| **Salud de discos** | SMART leído directamente del disco (NVMe, SATA y SSD en cajas USB): vida útil restante, horas, datos escritos, temperatura, sectores dañados, registro de errores del propio disco y la tabla completa de atributos. Estado **Bueno / No ideal / Precaución / Malo**: «No ideal» avisa de un disco sin sectores dañados que ya no está como nuevo. **Autoprueba** interna del disco y **test de superficie** que mide el tiempo de lectura de cada zona y vuelve a probar las zonas lentas. |
 | **Almacenamiento** | Qué carpetas y archivos ocupan más (con barras de porcentaje), y cachés de navegadores y programas. Analiza un disco varias veces más rápido que la consola. |
 | **Limpieza** | Temporales, cachés, miniaturas, shaders, logs, Windows Update y papelera, con vista previa antes de borrar. |
 | **Memoria RAM** | Procesos que más consumen, con su porcentaje de la RAM, y liberación de memoria. |
@@ -57,14 +57,14 @@ Al abrir el instalador, Windows SmartScreen puede mostrar ese aviso. Sale con ca
 Si quieres comprobar que el archivo es el original, compara su huella SHA-256 con la que aparece en la página de cada versión:
 
 ```powershell
-Get-FileHash .\RigPulse-Setup-2.2.2.exe -Algorithm SHA256
+Get-FileHash .\RigPulse-Setup-2.2.3.exe -Algorithm SHA256
 ```
 
 Descárgalo solo desde esta página. Si lo encuentras en otro sitio, no es oficial.
 
 ## Permisos de administrador
 
-RigPulse funciona sin administrador. Con administrador se desbloquean la temperatura de la CPU y la placa base, los datos completos de salud de los discos, la limpieza de carpetas del sistema y la medición de FPS. La primera vez que lo abres te pregunta si quieres que arranque así.
+RigPulse funciona sin administrador. Con administrador se desbloquean la temperatura de la CPU y la placa base, los datos completos de salud de los discos SATA y USB (Windows solo deja leerlos así, aunque el disco vaya dentro del PC; los NVMe internos se leen sin permisos), la limpieza de carpetas del sistema y la medición de FPS. La primera vez que lo abres te pregunta si quieres que arranque así.
 
 ## Privacidad
 
