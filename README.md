@@ -19,18 +19,22 @@
 
 | Sección | |
 |---|---|
-| **Panel** | Uso de CPU, RAM, GPU y disco en tiempo real, temperaturas y espacio de cada unidad (las unidades que conectas o quitas aparecen y desaparecen solas). |
+| **Panel** | Uso de CPU, RAM, GPU y disco en tiempo real, temperaturas y espacio de cada unidad, con su tipo (HDD, SSD o M.2). Las unidades que conectas o quitas aparecen y desaparecen solas. |
 | **Recomendaciones** | Revisa temperaturas, RAM, discos, archivos basura y programas de inicio, y te dice qué conviene hacer. Tú eliges qué se aplica. |
 | **Programas de inicio** | Lo que arranca con Windows. Puedes desactivarlo y volver a activarlo (no desinstala nada). |
 | **Salud de discos** | SMART leído directamente del disco (NVMe, SATA y SSD en cajas USB): vida útil restante, horas, datos escritos, temperatura, sectores dañados, registro de errores del propio disco y la tabla completa de atributos. Estado **Bueno / No ideal / Precaución / Malo**: «No ideal» avisa de un disco sin sectores dañados que ya no está como nuevo. **Autoprueba** interna del disco y **test de superficie** que mide el tiempo de lectura de cada zona y vuelve a probar las zonas lentas. |
+| **Temperaturas** | Historial de CPU, gráfica y disco por días o semanas, y comparación de este mes con el anterior con un uso parecido, para ver si tu PC se calienta más que antes. |
 | **Almacenamiento** | Qué carpetas y archivos ocupan más (con barras de porcentaje), y cachés de navegadores y programas. Analiza un disco varias veces más rápido que la consola. En los **archivos más grandes** te dice qué es cada uno y si conviene borrarlo, y puedes enviarlos a la Papelera tras confirmar (los del sistema y de programas no se pueden marcar). |
 | **Limpieza** | Temporales, cachés, miniaturas, shaders, logs, Windows Update y papelera, con vista previa antes de borrar. Tú eliges: enviar a la Papelera (recuperable) o borrar directamente, que libera el espacio al momento. |
+| **Archivos duplicados** | Encuentra archivos con el mismo contenido, aunque tengan otro nombre. Tú eliges qué copia se queda; las demás van siempre a la Papelera. |
 | **Memoria RAM** | Procesos que más consumen, con su porcentaje de la RAM, y liberación de memoria. |
 | **Modo rendimiento** | Para trabajar con programas pesados: máximo rendimiento de energía, menos efectos visuales y más prioridad para la app que usas. Se puede activar solo al abrir los programas que elijas. Al desactivarlo todo vuelve a como estaba. |
 | **Modo gaming** | Alto rendimiento y prioridad al juego, manual o automático al abrir un juego; las apps en segundo plano le ceden CPU, memoria y disco. Resumen de cada partida (FPS, 1 % low, temperaturas y qué apps molestaron) y una revisión del PC para juegos. **Perfiles por juego**, con los juegos de Steam, Epic, Riot, Xbox, GOG, EA, Ubisoft y Battle.net detectados solos, y una **recomendación** de perfil y de gráficos sacada de tus partidas. |
 | **Mini panel** | Ventana pequeña siempre encima con temperaturas, uso y FPS mientras juegas. Si un juego en pantalla completa exclusiva lo tapa, te dice por qué y cómo arreglarlo (sin meterse en el juego). |
 | **Antivirus básico** | Vigila en tiempo real Descargas y Escritorio y analiza cada memoria USB al conectarla, con el motor de Microsoft Defender y reglas propias (doble extensión, accesos directos que lanzan scripts, `autorun.inf`, archivos sin firma…). Te avisa y tú decides: cuarentena o ignorar. Complementa a Defender, no lo sustituye. |
 | **Controladores** | Comprueba con Windows Update si hay controladores nuevos y marca los muy antiguos, con enlaces a NVIDIA, AMD, Intel y la web de tu placa base. Solo lee: no instala nada. |
+| **Ficha del PC** | Placa base, procesador, gráfica, RAM y discos, para copiar en un foro o guardar en `.txt` o `.json`. Sin números de serie ni tu nombre. |
+| **Test de velocidad** | Bajada, subida y ping de tu conexión. Solo se ejecuta cuando pulsas el botón: gasta datos (hasta 400 MB) y usa un servidor de Cloudflare. |
 | **Seguridad** | Análisis con Microsoft Defender y cuarentena de archivos sospechosos. |
 | **Privacidad** | Ajustes de telemetría de Windows, uno por uno y con opción de deshacer. |
 | **Respaldo** | Copias de carpetas o discos a otro disco, incrementales, con vista previa, velocidad y tiempo restante. Motor de copia propio, más rápido que Robocopy. Guarda las **versiones anteriores** de lo que cambia o se quita, **verifica** cada copia, se puede **programar** (cada día, cada semana o al conectar el disco) y **restaurar** archivos por fecha. |
@@ -59,7 +63,7 @@ Al abrir el instalador, Windows SmartScreen puede mostrar ese aviso. Sale con ca
 Si quieres comprobar que el archivo es el original, compara su huella SHA-256 con la que aparece en la página de cada versión:
 
 ```powershell
-Get-FileHash .\RigPulse-Setup-2.5.0.exe -Algorithm SHA256
+Get-FileHash .\RigPulse-Setup-2.6.0.exe -Algorithm SHA256
 ```
 
 Descárgalo solo desde esta página. Si lo encuentras en otro sitio, no es oficial.
@@ -70,7 +74,7 @@ RigPulse funciona sin administrador. Con administrador se desbloquean la tempera
 
 ## Privacidad
 
-RigPulse no envía datos personales ni de uso a ningún servidor. Solo se conecta a internet una vez por semana para ver si hay versiones nuevas de RigPulse (en esta página de GitHub) y de los componentes de sensores, sin enviar nada tuyo (las dos comprobaciones se pueden desactivar en Ajustes), y cuando tú lo pides. Tu configuración se guarda en `%LOCALAPPDATA%\PCOptimizer` (la versión portable, en su carpeta `Datos`).
+RigPulse no envía datos personales ni de uso a ningún servidor. Solo se conecta a internet una vez por semana para ver si hay versiones nuevas de RigPulse (en esta página de GitHub) y de los componentes de sensores, sin enviar nada tuyo (las dos comprobaciones se pueden desactivar en Ajustes), y cuando tú lo pides. El test de velocidad usa un servidor de Cloudflare, que ve tu dirección IP como cualquier web; no envía nada de tu PC. Tu configuración se guarda en `%LOCALAPPDATA%\PCOptimizer` (la versión portable, en su carpeta `Datos`).
 
 ## Errores y sugerencias
 
