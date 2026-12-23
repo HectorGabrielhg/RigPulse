@@ -24,7 +24,7 @@
 | **Programas de inicio** | Lo que arranca con Windows. Puedes desactivarlo y volver a activarlo (no desinstala nada). |
 | **Salud de discos** | SMART leído directamente del disco (NVMe, SATA y SSD en cajas USB): vida útil restante, horas, datos escritos, temperatura, sectores dañados, registro de errores del propio disco y la tabla completa de atributos. Estado **Bueno / No ideal / Precaución / Malo**: «No ideal» avisa de un disco sin sectores dañados que ya no está como nuevo. **Autoprueba** interna del disco y **test de superficie** que mide el tiempo de lectura de cada zona y vuelve a probar las zonas lentas. |
 | **Almacenamiento** | Qué carpetas y archivos ocupan más (con barras de porcentaje), y cachés de navegadores y programas. Analiza un disco varias veces más rápido que la consola. En los **archivos más grandes** te dice qué es cada uno y si conviene borrarlo, y puedes enviarlos a la Papelera tras confirmar (los del sistema y de programas no se pueden marcar). |
-| **Limpieza** | Temporales, cachés, miniaturas, shaders, logs, Windows Update y papelera, con vista previa antes de borrar. |
+| **Limpieza** | Temporales, cachés, miniaturas, shaders, logs, Windows Update y papelera, con vista previa antes de borrar. Tú eliges: enviar a la Papelera (recuperable) o borrar directamente, que libera el espacio al momento. |
 | **Memoria RAM** | Procesos que más consumen, con su porcentaje de la RAM, y liberación de memoria. |
 | **Modo rendimiento** | Para trabajar con programas pesados: máximo rendimiento de energía, menos efectos visuales y más prioridad para la app que usas. Se puede activar solo al abrir los programas que elijas. Al desactivarlo todo vuelve a como estaba. |
 | **Modo gaming** | Alto rendimiento y prioridad al juego, manual o automático al abrir un juego; las apps en segundo plano le ceden CPU, memoria y disco. Resumen de cada partida (FPS, 1 % low, temperaturas y qué apps molestaron) y una revisión del PC para juegos. **Perfiles por juego**, con los juegos de Steam, Epic, Riot, Xbox, GOG, EA, Ubisoft y Battle.net detectados solos, y una **recomendación** de perfil y de gráficos sacada de tus partidas. |
@@ -59,7 +59,7 @@ Al abrir el instalador, Windows SmartScreen puede mostrar ese aviso. Sale con ca
 Si quieres comprobar que el archivo es el original, compara su huella SHA-256 con la que aparece en la página de cada versión:
 
 ```powershell
-Get-FileHash .\RigPulse-Setup-2.4.1.exe -Algorithm SHA256
+Get-FileHash .\RigPulse-Setup-2.5.0.exe -Algorithm SHA256
 ```
 
 Descárgalo solo desde esta página. Si lo encuentras en otro sitio, no es oficial.
