@@ -66,6 +66,10 @@ Get-FileHash .\RigPulse-Setup-2.10.1.exe -Algorithm SHA256
 
 Descárgalo solo desde esta página. Si lo encuentras en otro sitio, no es oficial.
 
+### Análisis en VirusTotal
+
+El instalador de la versión 2.10.1 se analizó el 24 de diciembre de 2026: **0 detecciones de 69 antivirus**. [Ver el informe completo](https://www.virustotal.com/gui/file/289a1c9015b12973faadb10c15a197cf738fa267b0c6be7a56fd626729b22478).
+
 ## Permisos de administrador
 
 RigPulse funciona sin administrador. Con administrador se desbloquean la temperatura de la CPU y la placa base, los datos completos de salud de los discos SATA y USB (Windows solo deja leerlos así, aunque el disco vaya dentro del PC; los NVMe internos se leen sin permisos), la limpieza de carpetas del sistema y la medición de FPS. Instalar un controlador pide ese permiso en el momento. La primera vez que lo abres te pregunta si quieres que arranque así.
