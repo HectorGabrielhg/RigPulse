@@ -33,8 +33,7 @@
 | **Mini panel** | Ventana pequeña siempre encima con temperaturas, uso y FPS mientras juegas. Si un juego en pantalla completa exclusiva lo tapa, te dice por qué y cómo arreglarlo (sin meterse en el juego). |
 | **Antivirus básico** | Vigila en tiempo real Descargas y Escritorio y analiza cada memoria USB al conectarla, con el motor de Microsoft Defender y reglas propias (doble extensión, accesos directos que lanzan scripts, `autorun.inf`, archivos sin firma…). Te avisa y tú decides: cuarentena o ignorar. Complementa a Defender, no lo sustituye. |
 | **Controladores** | Comprueba con Windows Update si hay controladores nuevos y marca los muy antiguos, con enlaces a NVIDIA, AMD, Intel y la web de tu placa base. Si a un dispositivo le falta el controlador, te lo dice y puede instalarlo desde Windows Update, siempre con tu confirmación. No cambia los que ya funcionan. |
-| **Ficha del PC** | Placa base, procesador, gráfica, RAM y discos, para copiar en un foro o guardar en `.txt` o `.json`. Sin números de serie ni tu nombre. |
-| **Test de velocidad** | Bajada, subida y ping de tu conexión. Solo se ejecuta cuando pulsas el botón: gasta datos (hasta 400 MB) y usa un servidor de Cloudflare. |
+| **Ficha del PC** | Placa base, procesador, gráfica, RAM y discos, para copiar en un foro o guardar en un **PDF** listo para imprimir o enviar. Sin números de serie ni tu nombre. |
 | **Seguridad** | Análisis con Microsoft Defender y cuarentena de archivos sospechosos. |
 | **Privacidad** | Ajustes de telemetría de Windows, uno por uno y con opción de deshacer. |
 | **Respaldo** | Copias de carpetas o discos a otro disco, incrementales, con vista previa, velocidad y tiempo restante. Motor de copia propio, más rápido que Robocopy. Guarda las **versiones anteriores** de lo que cambia o se quita, **verifica** cada copia, se puede **programar** (cada día, cada semana o al conectar el disco) y **restaurar** archivos por fecha. |
@@ -63,7 +62,7 @@ Al abrir el instalador, Windows SmartScreen puede mostrar ese aviso. Sale con ca
 Si quieres comprobar que el archivo es el original, compara su huella SHA-256 con la que aparece en la página de cada versión:
 
 ```powershell
-Get-FileHash .\RigPulse-Setup-2.7.0.exe -Algorithm SHA256
+Get-FileHash .\RigPulse-Setup-2.8.0.exe -Algorithm SHA256
 ```
 
 Descárgalo solo desde esta página. Si lo encuentras en otro sitio, no es oficial.
@@ -74,7 +73,7 @@ RigPulse funciona sin administrador. Con administrador se desbloquean la tempera
 
 ## Privacidad
 
-RigPulse no envía datos personales ni de uso a ningún servidor. Solo se conecta a internet una vez por semana para ver si hay versiones nuevas de RigPulse (en esta página de GitHub) y de los componentes de sensores, sin enviar nada tuyo (las dos comprobaciones se pueden desactivar en Ajustes), y cuando tú lo pides. El test de velocidad usa un servidor de Cloudflare, que ve tu dirección IP como cualquier web; no envía nada de tu PC. Tu configuración se guarda en `%LOCALAPPDATA%\PCOptimizer` (la versión portable, en su carpeta `Datos`).
+RigPulse no envía datos personales ni de uso a ningún servidor. Solo se conecta a internet una vez por semana para ver si hay versiones nuevas de RigPulse (en esta página de GitHub) y de los componentes de sensores, sin enviar nada tuyo (las dos comprobaciones se pueden desactivar en Ajustes), y cuando tú lo pides. Tu configuración se guarda en `%LOCALAPPDATA%\PCOptimizer` (la versión portable, en su carpeta `Datos`).
 
 ## Errores y sugerencias
 
