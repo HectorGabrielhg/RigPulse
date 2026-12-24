@@ -32,7 +32,7 @@
 | **Modo gaming** | Alto rendimiento y prioridad al juego, manual o automático al abrir un juego; las apps en segundo plano le ceden CPU, memoria y disco. Resumen de cada partida (FPS, 1 % low, temperaturas y qué apps molestaron) y una revisión del PC para juegos. **Perfiles por juego**, con los juegos de Steam, Epic, Riot, Xbox, GOG, EA, Ubisoft y Battle.net detectados solos, y una **recomendación** de perfil y de gráficos sacada de tus partidas. |
 | **Mini panel** | Ventana pequeña siempre encima con temperaturas, uso y FPS mientras juegas. Si un juego en pantalla completa exclusiva lo tapa, te dice por qué y cómo arreglarlo (sin meterse en el juego). |
 | **Antivirus básico** | Vigila en tiempo real Descargas y Escritorio y analiza cada memoria USB al conectarla, con el motor de Microsoft Defender y reglas propias (doble extensión, accesos directos que lanzan scripts, `autorun.inf`, archivos sin firma…). Te avisa y tú decides: cuarentena o ignorar. Complementa a Defender, no lo sustituye. |
-| **Controladores** | Comprueba con Windows Update si hay controladores nuevos y marca los muy antiguos, con enlaces a NVIDIA, AMD, Intel y la web de tu placa base. Solo lee: no instala nada. |
+| **Controladores** | Comprueba con Windows Update si hay controladores nuevos y marca los muy antiguos, con enlaces a NVIDIA, AMD, Intel y la web de tu placa base. Si a un dispositivo le falta el controlador, te lo dice y puede instalarlo desde Windows Update, siempre con tu confirmación. No cambia los que ya funcionan. |
 | **Ficha del PC** | Placa base, procesador, gráfica, RAM y discos, para copiar en un foro o guardar en `.txt` o `.json`. Sin números de serie ni tu nombre. |
 | **Test de velocidad** | Bajada, subida y ping de tu conexión. Solo se ejecuta cuando pulsas el botón: gasta datos (hasta 400 MB) y usa un servidor de Cloudflare. |
 | **Seguridad** | Análisis con Microsoft Defender y cuarentena de archivos sospechosos. |
@@ -63,14 +63,14 @@ Al abrir el instalador, Windows SmartScreen puede mostrar ese aviso. Sale con ca
 Si quieres comprobar que el archivo es el original, compara su huella SHA-256 con la que aparece en la página de cada versión:
 
 ```powershell
-Get-FileHash .\RigPulse-Setup-2.6.0.exe -Algorithm SHA256
+Get-FileHash .\RigPulse-Setup-2.7.0.exe -Algorithm SHA256
 ```
 
 Descárgalo solo desde esta página. Si lo encuentras en otro sitio, no es oficial.
 
 ## Permisos de administrador
 
-RigPulse funciona sin administrador. Con administrador se desbloquean la temperatura de la CPU y la placa base, los datos completos de salud de los discos SATA y USB (Windows solo deja leerlos así, aunque el disco vaya dentro del PC; los NVMe internos se leen sin permisos), la limpieza de carpetas del sistema y la medición de FPS. La primera vez que lo abres te pregunta si quieres que arranque así.
+RigPulse funciona sin administrador. Con administrador se desbloquean la temperatura de la CPU y la placa base, los datos completos de salud de los discos SATA y USB (Windows solo deja leerlos así, aunque el disco vaya dentro del PC; los NVMe internos se leen sin permisos), la limpieza de carpetas del sistema y la medición de FPS. Instalar un controlador que falta pide ese permiso en el momento. La primera vez que lo abres te pregunta si quieres que arranque así.
 
 ## Privacidad
 
