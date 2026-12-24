@@ -31,13 +31,13 @@
 | **Modo rendimiento** | Para trabajar con programas pesados: máximo rendimiento de energía, menos efectos visuales y más prioridad para la app que usas. Se puede activar solo al abrir los programas que elijas. Al desactivarlo todo vuelve a como estaba. |
 | **Modo gaming** | Alto rendimiento y prioridad al juego, manual o automático al abrir un juego; las apps en segundo plano le ceden CPU, memoria y disco. Resumen de cada partida (FPS, 1 % low, temperaturas y qué apps molestaron) y una revisión del PC para juegos. **Perfiles por juego**, con los juegos de Steam, Epic, Riot, Xbox, GOG, EA, Ubisoft y Battle.net detectados solos, y una **recomendación** de perfil y de gráficos sacada de tus partidas. |
 | **Mini panel** | Ventana pequeña siempre encima con temperaturas, uso, FPS y ping mientras juegas. Si un juego en pantalla completa exclusiva lo tapa, te dice por qué y cómo arreglarlo (sin meterse en el juego). |
-| **Antivirus y seguridad** | Vigila en tiempo real Descargas, Escritorio y cada memoria USB, con el motor de Microsoft Defender y reglas propias (doble extensión, programas disfrazados de documento, `.zip` sospechosos, `autorun.inf`…). Avisa si un programa nuevo se pone a arrancar con Windows o si muchos documentos cambian de golpe, revisa las protecciones de Windows y busca archivos sospechosos. Tú decides: cuarentena, ignorar o marcar como de confianza. Complementa a Defender, no lo sustituye. |
-| **Controladores** | Comprueba con Windows Update si hay controladores nuevos y marca los muy antiguos, con enlaces a NVIDIA, AMD, Intel y la web de tu placa base. Si a un dispositivo le falta el controlador, te lo dice y puede instalarlo desde Windows Update, siempre con tu confirmación. No cambia los que ya funcionan. |
+| **Antivirus y seguridad** | Vigila en tiempo real Descargas, Escritorio y cada memoria USB, con el motor de Microsoft Defender y reglas propias (doble extensión, programas disfrazados de documento, `.zip` sospechosos, `autorun.inf`…). Avisa si un programa nuevo se pone a arrancar con Windows o si muchos documentos cambian de golpe, revisa las protecciones de Windows y busca archivos sospechosos. Tú decides: cuarentena, ignorar o marcar como de confianza. También puedes detener un análisis de Defender y elegir cuánta CPU usa. Complementa a Defender, no lo sustituye. |
+| **Controladores** | Busca los que le faltan a tu PC y los que tienen uno más nuevo, y descarga e instala los que ofrece Windows Update, siempre con tu confirmación. Marca los muy antiguos y, para lo que Windows Update no tiene, abre la web de NVIDIA, AMD, Intel o tu placa base, o el catálogo de Microsoft. |
 | **Ficha del PC** | Placa base, procesador, gráfica, RAM y discos, para copiar en un foro o guardar en un **PDF** listo para imprimir o enviar. Sin números de serie ni tu nombre. |
 | **Privacidad** | Ajustes de telemetría de Windows, uno por uno y con opción de deshacer. |
 | **Respaldo** | Copias de carpetas o discos a otro disco, incrementales, con vista previa, velocidad y tiempo restante. Motor de copia propio, más rápido que Robocopy. Guarda las **versiones anteriores** de lo que cambia o se quita, **verifica** cada copia, se puede **programar** (cada día, cada semana o al conectar el disco) y **restaurar** archivos por fecha. |
 | **Actualizaciones** | Avisa cuando hay una versión nueva de RigPulse y la instala con un clic, comprobando antes su huella SHA-256. Nunca se instala sola. |
-| **Ajustes** | Tema, mini panel, limpieza programada y qué páginas ver en el menú de la izquierda (si quitas «Antivirus y seguridad», también se apaga su vigilancia). |
+| **Ajustes** | Tema (ocho, entre ellos Blanco y Negro), mini panel, limpieza programada y qué páginas ver en el menú de la izquierda (si quitas «Antivirus y seguridad», también se apaga su vigilancia). |
 
 ## Instalación
 
@@ -61,14 +61,14 @@ Al abrir el instalador, Windows SmartScreen puede mostrar ese aviso. Sale con ca
 Si quieres comprobar que el archivo es el original, compara su huella SHA-256 con la que aparece en la página de cada versión:
 
 ```powershell
-Get-FileHash .\RigPulse-Setup-2.9.0.exe -Algorithm SHA256
+Get-FileHash .\RigPulse-Setup-2.10.0.exe -Algorithm SHA256
 ```
 
 Descárgalo solo desde esta página. Si lo encuentras en otro sitio, no es oficial.
 
 ## Permisos de administrador
 
-RigPulse funciona sin administrador. Con administrador se desbloquean la temperatura de la CPU y la placa base, los datos completos de salud de los discos SATA y USB (Windows solo deja leerlos así, aunque el disco vaya dentro del PC; los NVMe internos se leen sin permisos), la limpieza de carpetas del sistema y la medición de FPS. Instalar un controlador que falta pide ese permiso en el momento. La primera vez que lo abres te pregunta si quieres que arranque así.
+RigPulse funciona sin administrador. Con administrador se desbloquean la temperatura de la CPU y la placa base, los datos completos de salud de los discos SATA y USB (Windows solo deja leerlos así, aunque el disco vaya dentro del PC; los NVMe internos se leen sin permisos), la limpieza de carpetas del sistema y la medición de FPS. Instalar un controlador pide ese permiso en el momento. La primera vez que lo abres te pregunta si quieres que arranque así.
 
 ## Privacidad
 
